@@ -13,6 +13,16 @@
 - **Python:** Average Latency ~1,800ms | Throughput ~63 req/s
 - **Conclusion:** C++ ให้ความเร็ว (Response Time) สูงกว่า Python ประมาณ 300 เท่าในงานคำนวณ
 
+##  Evidence & Test Results
+
+### 1. Integration Testing (Robot Framework)
+เพื่อให้มั่นใจว่าทั้งสองภาษาให้ผลลัพธ์ที่ถูกต้องตรงกัน ผมจึงใช้ Robot Framework ในการทำ Automation Verification
+![Robot Framework Pass](./screenshots/robot-pass.png)
+
+### 2. Performance Benchmarking (JMeter)
+ผลลัพธ์การเปรียบเทียบ Latency และ Throughput ระหว่าง Python และ C++
+![JMeter Summary Report](./screenshots/jmeter-results.png)
+
 ## 🛠️ How to Run
 1. Clone repository
 2. Run `docker-compose up --build`
